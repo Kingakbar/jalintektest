@@ -237,3 +237,4 @@ function speedUp() {
 
 // langsung jalankan speedUp() kalau mau langsung percepat setelah load
 speedUp();
+
